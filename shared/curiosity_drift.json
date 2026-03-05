@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-05T19:29:49.034309+00:00",
+  "timestamp": "2026-03-05T19:30:45.932419+00:00",
   "session_id": null,
   "targets": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "id": "xsxihy6i",
-      "curiosity_score": 0.57,
+      "curiosity_score": 0.5737,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
       "preview": "Robot embodiment progress: Lex assembling tri-track chassis. Tracks nearly ready to connect. Phase 1 of embodiment roadm",
@@ -29,7 +29,7 @@
         "isolation": 1.0,
         "bridging": 0.0,
         "domain_gap": 0.3,
-        "survivor": 0.4,
+        "survivor": 0.425,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3639,
+    "nodes": 3640,
     "edges": 22435,
-    "density": 0.001695,
+    "density": 0.001694,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
