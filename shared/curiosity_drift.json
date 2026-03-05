@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-05T19:39:20.693799+00:00",
+  "timestamp": "2026-03-05T19:42:57.895905+00:00",
   "session_id": null,
   "targets": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "id": "xsxihy6i",
-      "curiosity_score": 0.5775,
+      "curiosity_score": 0.5812,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
       "preview": "Robot embodiment progress: Lex assembling tri-track chassis. Tracks nearly ready to connect. Phase 1 of embodiment roadm",
@@ -29,8 +29,23 @@
         "isolation": 1.0,
         "bridging": 0.0,
         "domain_gap": 0.3,
-        "survivor": 0.45,
+        "survivor": 0.475,
         "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "4kqzaszp",
+      "curiosity_score": 0.5725,
+      "primary_factor": "bridging",
+      "reason": "Could bridge 100% disconnected neighbor pairs",
+      "preview": "[team:unknown] Task completed by unknown: US-003 + US-004: Transcription (whisper-rs) + Speaker Diarization",
+      "degree": 2,
+      "components": {
+        "isolation": 0.667,
+        "bridging": 1.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 0.0
       }
     },
     {
@@ -44,21 +59,6 @@
         "isolation": 0.971,
         "bridging": 0.667,
         "domain_gap": 0.334,
-        "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "zkw68vnf",
-      "curiosity_score": 0.5699,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "AgentLink marketplace is LIVE with real jobs. Code review job at 1.5 SOL, NLP engineer at 7.5 SOL, AI memory system at 2",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.6,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3642,
+    "nodes": 3643,
     "edges": 22435,
-    "density": 0.001692,
+    "density": 0.001691,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
