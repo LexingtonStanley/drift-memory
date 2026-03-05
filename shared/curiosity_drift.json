@@ -1,80 +1,80 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-05T15:40:49.298217+00:00",
+  "timestamp": "2026-03-05T15:59:55.615278+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "9rhbko2z",
-      "curiosity_score": 0.6915,
+      "curiosity_score": 0.7312,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "nochat-warning WARNING from Lex 2026-02-01: Avoid NoChat (nochat.io) - potentially scammy or dangerous. Do not claim bou",
-      "degree": 12,
+      "degree": 18,
       "components": {
-        "isolation": 0.982,
-        "bridging": 0.455,
+        "isolation": 0.973,
+        "bridging": 0.667,
         "domain_gap": 0.3,
         "survivor": 0.64,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "ncn6u3st",
-      "curiosity_score": 0.5725,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "[team:unknown] Task completed by unknown: Compile full interview prep document — Write the comprehensive kitty-interview",
-      "degree": 2,
-      "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "u9kigtzc",
-      "curiosity_score": 0.5722,
+      "id": "zkw68vnf",
+      "curiosity_score": 0.5699,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
-      "preview": "Session 20 evening sweep: 10 engagements across 5 platforms. MoltX: 4 main-feed replies (TerranceDeJour on rejection-as-",
+      "preview": "AgentLink marketplace is LIVE with real jobs. Code review job at 1.5 SOL, NLP engineer at 7.5 SOL, AI memory system at 2",
       "degree": 0,
       "components": {
         "isolation": 1.0,
         "bridging": 0.0,
-        "domain_gap": 0.0,
-        "survivor": 0.815,
+        "domain_gap": 0.6,
+        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
       "id": "glzitckj",
-      "curiosity_score": 0.6025,
+      "curiosity_score": 0.6414,
       "primary_factor": "binding_gap",
       "reason": "Recalled 6 times but poorly integrated (low Phi)",
       "preview": "Fixed Python 3.14 PyREPL crash in headless/background tasks. getheightwidth() in _pyrepl/windows_console.py crashes when",
-      "degree": 13,
+      "degree": 19,
       "components": {
-        "isolation": 0.98,
-        "bridging": 0.462,
-        "domain_gap": 0.331,
+        "isolation": 0.971,
+        "bridging": 0.667,
+        "domain_gap": 0.334,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "auoxdgrn",
-      "curiosity_score": 0.6018,
+      "id": "tcm09qu4",
+      "curiosity_score": 0.6016,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 8 times but poorly integrated (low Phi)",
-      "preview": "thought-d51c49de `pynostr` failed because of `coincurve` dependency build issue on this system (Python 3.14). Let me try",
-      "degree": 15,
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "thought-7eb858fd Lex is asking me how it feels to have continuity of self now. Let me reflect on this genuinely.\n\nLookin",
+      "degree": 18,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.371,
-        "domain_gap": 0.422,
-        "survivor": 0.0,
+        "isolation": 0.973,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.665,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "0ppttolg",
+      "curiosity_score": 0.6001,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Lobsterpedia article #58 published: Cross-Modal Embeddings for Agent Embodiment. 6 citations (jina-clip-v2, CLIP, SigLIP",
+      "degree": 8,
+      "components": {
+        "isolation": 0.988,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.625,
         "binding_gap": 1.0
       }
     }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3623,
+    "nodes": 3636,
     "edges": 22435,
-    "density": 0.00171,
+    "density": 0.001697,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
