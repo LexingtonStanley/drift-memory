@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-07T00:31:36.413114+00:00",
+  "timestamp": "2026-03-10T19:24:25.444819+00:00",
   "session_id": null,
   "targets": [
     {
@@ -43,7 +43,7 @@
       "components": {
         "isolation": 0.971,
         "bridging": 0.667,
-        "domain_gap": 0.334,
+        "domain_gap": 0.333,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3674,
-    "edges": 24150,
-    "density": 0.00179,
+    "nodes": 3678,
+    "edges": 24182,
+    "density": 0.001788,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
