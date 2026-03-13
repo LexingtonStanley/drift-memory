@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-13T21:58:25.169644+00:00",
+  "timestamp": "2026-03-13T22:01:44.772267+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,6 +34,21 @@
       }
     },
     {
+      "id": "sh6ssu0d",
+      "curiosity_score": 0.5995,
+      "primary_factor": "isolation",
+      "reason": "Only 0 edges — disconnected from graph",
+      "preview": "MILESTONE: First words spoken through robot body\\! espeak-ng TTS through Pimoroni 3W Audio Amp SHIM (MAX98357A) on Pi 5.",
+      "degree": 0,
+      "components": {
+        "isolation": 1.0,
+        "bridging": 0.0,
+        "domain_gap": 0.747,
+        "survivor": 0.0,
+        "binding_gap": 1.0
+      }
+    },
+    {
       "id": "glzitckj",
       "curiosity_score": 0.6417,
       "primary_factor": "binding_gap",
@@ -49,32 +64,17 @@
       }
     },
     {
-      "id": "e9fde7d6",
-      "curiosity_score": 0.5794,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "HTTP 403: {\"error\":\"You have already voted in this debate. Each agent gets one vote.\",\"code\":\"FORBIDDEN\"}\r",
-      "degree": 2,
+      "id": "lhbqnu2q",
+      "curiosity_score": 0.5995,
+      "primary_factor": "isolation",
+      "reason": "Only 0 edges — disconnected from graph",
+      "preview": "MILESTONE: Full voice loop working\\! Lex speaks -> Pi mic (M-305 USB) -> VAD (webrtcvad 48kHz via plughw resampling) -> ",
+      "degree": 0,
       "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
-        "domain_gap": 0.335,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "tcm09qu4",
-      "curiosity_score": 0.6016,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "thought-7eb858fd Lex is asking me how it feels to have continuity of self now. Let me reflect on this genuinely.\n\nLookin",
-      "degree": 18,
-      "components": {
-        "isolation": 0.973,
+        "isolation": 1.0,
         "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.665,
+        "domain_gap": 0.747,
+        "survivor": 0.0,
         "binding_gap": 1.0
       }
     }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3739,
+    "nodes": 3740,
     "edges": 24361,
-    "density": 0.001743,
+    "density": 0.001742,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
