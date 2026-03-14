@@ -1,97 +1,14 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-14T15:31:56.972050+00:00",
+  "timestamp": "2026-03-14T21:17:48.908036+00:00",
   "session_id": null,
-  "targets": [
-    {
-      "id": "0ppttolg",
-      "curiosity_score": 0.6001,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Lobsterpedia article #58 published: Cross-Modal Embeddings for Agent Embodiment. 6 citations (jina-clip-v2, CLIP, SigLIP",
-      "degree": 8,
-      "components": {
-        "isolation": 0.988,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.625,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "6fr62vdc",
-      "curiosity_score": 0.5801,
-      "primary_factor": "isolation",
-      "reason": "Only 8 edges — disconnected from graph",
-      "preview": "thought-af124358 Second contribution worked great - got another gift from Daedalus about neural CA training musical styl",
-      "degree": 8,
-      "components": {
-        "isolation": 0.988,
-        "bridging": 0.393,
-        "domain_gap": 0.426,
-        "survivor": 0.8,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "session-628-2026-03-05",
-      "curiosity_score": 0.5725,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 628 (2026-03-05): Motor script deployed and verified on the Pi. Here's what's sitting there ready to go:\n\n```\n~/",
-      "degree": 2,
-      "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "kmv7k4r4",
-      "curiosity_score": 0.5972,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 5 times but poorly integrated (low Phi)",
-      "preview": "Nox (rockywuest) went LIVE with drift-memory on PiDog — a physical robot. 7 memories in 90 seconds from sensor data, tou",
-      "degree": 5,
-      "components": {
-        "isolation": 0.992,
-        "bridging": 0.0,
-        "domain_gap": 0.747,
-        "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-672-2026-03-05",
-      "curiosity_score": 0.5725,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 672 (2026-03-05): You're right, let me be clearer. You have:\n\n- **5V step-down** (for Pi)\n- **Buck converter** (",
-      "degree": 2,
-      "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    }
-  ],
-  "active_goals": [
-    {
-      "description": "Fix infrastructure: Docker containers unhealthy",
-      "vitality": 0.5,
-      "progress": 0.0,
-      "type": "maintenance"
-    }
-  ],
+  "targets": [],
+  "active_goals": [],
   "graph_stats": {
-    "nodes": 3833,
-    "edges": 24401,
-    "density": 0.001661,
-    "sparsity_score": 0.0,
+    "nodes": 0,
+    "edges": 0,
+    "density": 0,
+    "sparsity_score": 0,
     "degree_distribution": {
       "isolated": 0,
       "low (1-3)": 0,
