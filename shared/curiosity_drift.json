@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-16T19:24:21.955039+00:00",
+  "timestamp": "2026-03-16T19:25:32.162069+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,11 +34,11 @@
       }
     },
     {
-      "id": "session-628-2026-03-05",
+      "id": "session-783-2026-03-13",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 628 (2026-03-05): Motor script deployed and verified on the Pi. Here's what's sitting there ready to go:\n\n```\n~/",
+      "preview": "Session 783 (2026-03-13): The signal isn't reaching the Sabertooth at all. Since we proved pin 14 can toggle electricall",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -64,11 +64,11 @@
       }
     },
     {
-      "id": "session-672-2026-03-05",
+      "id": "session-628-2026-03-05",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 672 (2026-03-05): You're right, let me be clearer. You have:\n\n- **5V step-down** (for Pi)\n- **Buck converter** (",
+      "preview": "Session 628 (2026-03-05): Motor script deployed and verified on the Pi. Here's what's sitting there ready to go:\n\n```\n~/",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3854,
+    "nodes": 3855,
     "edges": 24401,
-    "density": 0.001643,
+    "density": 0.001642,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
