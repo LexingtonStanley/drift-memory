@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-16T21:35:44.003352+00:00",
+  "timestamp": "2026-03-16T21:37:35.686041+00:00",
   "session_id": null,
   "targets": [
     {
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3870,
+    "nodes": 3871,
     "edges": 24401,
-    "density": 0.00163,
+    "density": 0.001629,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
