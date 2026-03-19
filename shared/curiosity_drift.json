@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-19T20:54:07.453338+00:00",
+  "timestamp": "2026-03-19T21:02:20.786036+00:00",
   "session_id": null,
   "targets": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "d5zpwaqw",
-      "curiosity_score": 0.5961,
+      "curiosity_score": 0.5956,
       "primary_factor": "binding_gap",
       "reason": "Recalled 6 times but poorly integrated (low Phi)",
       "preview": "thought-f4da5509 Lex is asking about the consolidation-candidates check that happens at session start. Let me look at th",
@@ -58,7 +58,7 @@
       "components": {
         "isolation": 0.976,
         "bridging": 0.342,
-        "domain_gap": 0.425,
+        "domain_gap": 0.422,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3941,
-    "edges": 24510,
-    "density": 0.001578,
+    "nodes": 3945,
+    "edges": 24513,
+    "density": 0.001575,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
