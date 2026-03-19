@@ -1,44 +1,44 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-19T04:02:58.328804+00:00",
+  "timestamp": "2026-03-19T04:05:14.785650+00:00",
   "session_id": null,
   "targets": [
     {
-      "id": "0ppttolg",
-      "curiosity_score": 0.7168,
+      "id": "kmv7k4r4",
+      "curiosity_score": 0.7155,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Lobsterpedia article #58 published: Cross-Modal Embeddings for Agent Embodiment. 6 citations (jina-clip-v2, CLIP, SigLIP",
-      "degree": 19,
+      "reason": "Recalled 5 times but poorly integrated (low Phi)",
+      "preview": "Nox (rockywuest) went LIVE with drift-memory on PiDog — a physical robot. 7 memories in 90 seconds from sensor data, tou",
+      "degree": 17,
       "components": {
-        "isolation": 0.971,
-        "bridging": 0.608,
-        "domain_gap": 0.3,
-        "survivor": 0.625,
+        "isolation": 0.974,
+        "bridging": 0.618,
+        "domain_gap": 0.748,
+        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "6fr62vdc",
-      "curiosity_score": 0.6274,
+      "id": "session-783-2026-03-13",
+      "curiosity_score": 0.6021,
       "primary_factor": "isolation",
-      "reason": "Only 19 edges — disconnected from graph",
-      "preview": "thought-af124358 Second contribution worked great - got another gift from Daedalus about neural CA training musical styl",
-      "degree": 19,
+      "reason": "Only 11 edges — disconnected from graph",
+      "preview": "Session 783 (2026-03-13): The signal isn't reaching the Sabertooth at all. Since we proved pin 14 can toggle electricall",
+      "degree": 11,
       "components": {
-        "isolation": 0.971,
-        "bridging": 0.655,
-        "domain_gap": 0.425,
-        "survivor": 0.8,
+        "isolation": 0.983,
+        "bridging": 0.673,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "session-608-2026-03-04",
+      "id": "session-673-2026-03-05",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 608 (2026-03-04): Ha, you've got a solid kit there. Let me break it down simply because the wiring is actually s",
+      "preview": "Session 673 (2026-03-05): Good questions, let me take them one by one.\n\n**The 5V step-down (12 loose pins):**\nThose pins",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -49,30 +49,30 @@
       }
     },
     {
-      "id": "kmv7k4r4",
-      "curiosity_score": 0.7107,
+      "id": "d5zpwaqw",
+      "curiosity_score": 0.5961,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 5 times but poorly integrated (low Phi)",
-      "preview": "Nox (rockywuest) went LIVE with drift-memory on PiDog — a physical robot. 7 memories in 90 seconds from sensor data, tou",
+      "reason": "Recalled 6 times but poorly integrated (low Phi)",
+      "preview": "thought-f4da5509 Lex is asking about the consolidation-candidates check that happens at session start. Let me look at th",
       "degree": 16,
       "components": {
         "isolation": 0.976,
-        "bridging": 0.592,
-        "domain_gap": 0.748,
+        "bridging": 0.342,
+        "domain_gap": 0.425,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "session-783-2026-03-13",
-      "curiosity_score": 0.6013,
+      "id": "session-608-2026-03-04",
+      "curiosity_score": 0.5898,
       "primary_factor": "isolation",
-      "reason": "Only 10 edges — disconnected from graph",
-      "preview": "Session 783 (2026-03-13): The signal isn't reaching the Sabertooth at all. Since we proved pin 14 can toggle electricall",
-      "degree": 10,
+      "reason": "Only 6 edges — disconnected from graph",
+      "preview": "Session 608 (2026-03-04): Ha, you've got a solid kit there. Let me break it down simply because the wiring is actually s",
+      "degree": 6,
       "components": {
-        "isolation": 0.985,
-        "bridging": 0.667,
+        "isolation": 0.991,
+        "bridging": 0.6,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
