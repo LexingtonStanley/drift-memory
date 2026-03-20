@@ -1,18 +1,18 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-20T15:53:27.324036+00:00",
+  "timestamp": "2026-03-20T15:56:51.316332+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "kmv7k4r4",
-      "curiosity_score": 0.7155,
+      "curiosity_score": 0.7232,
       "primary_factor": "binding_gap",
       "reason": "Recalled 5 times but poorly integrated (low Phi)",
       "preview": "Nox (rockywuest) went LIVE with drift-memory on PiDog — a physical robot. 7 memories in 90 seconds from sensor data, tou",
-      "degree": 17,
+      "degree": 19,
       "components": {
-        "isolation": 0.974,
-        "bridging": 0.618,
+        "isolation": 0.971,
+        "bridging": 0.661,
         "domain_gap": 0.748,
         "survivor": 0.0,
         "binding_gap": 1.0
@@ -20,25 +20,25 @@
     },
     {
       "id": "session-783-2026-03-13",
-      "curiosity_score": 0.6021,
+      "curiosity_score": 0.6076,
       "primary_factor": "isolation",
-      "reason": "Only 11 edges — disconnected from graph",
+      "reason": "Only 13 edges — disconnected from graph",
       "preview": "Session 783 (2026-03-13): The signal isn't reaching the Sabertooth at all. Since we proved pin 14 can toggle electricall",
-      "degree": 11,
+      "degree": 13,
       "components": {
-        "isolation": 0.983,
-        "bridging": 0.673,
+        "isolation": 0.98,
+        "bridging": 0.705,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "session-673-2026-03-05",
+      "id": "session-672-2026-03-05",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 673 (2026-03-05): Good questions, let me take them one by one.\n\n**The 5V step-down (12 loose pins):**\nThose pins",
+      "preview": "Session 672 (2026-03-05): You're right, let me be clearer. You have:\n\n- **5V step-down** (for Pi)\n- **Buck converter** (",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -49,30 +49,30 @@
       }
     },
     {
-      "id": "d5zpwaqw",
-      "curiosity_score": 0.5955,
+      "id": "mzizxdal",
+      "curiosity_score": 0.5935,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 6 times but poorly integrated (low Phi)",
-      "preview": "thought-f4da5509 Lex is asking about the consolidation-candidates check that happens at session start. Let me look at th",
-      "degree": 16,
+      "reason": "Recalled 3 times but poorly integrated (low Phi)",
+      "preview": "[Session 2026-02-18] Thread: Platform Sweep and Engagement. The agent launched multiple parallel agents to check and eng",
+      "degree": 17,
       "components": {
-        "isolation": 0.976,
-        "bridging": 0.342,
-        "domain_gap": 0.422,
+        "isolation": 0.974,
+        "bridging": 0.456,
+        "domain_gap": 0.3,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
       "id": "session-608-2026-03-04",
-      "curiosity_score": 0.5898,
+      "curiosity_score": 0.5903,
       "primary_factor": "isolation",
-      "reason": "Only 6 edges — disconnected from graph",
+      "reason": "Only 8 edges — disconnected from graph",
       "preview": "Session 608 (2026-03-04): Ha, you've got a solid kit there. Let me break it down simply because the wiring is actually s",
-      "degree": 6,
+      "degree": 8,
       "components": {
-        "isolation": 0.991,
-        "bridging": 0.6,
+        "isolation": 0.988,
+        "bridging": 0.607,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 3955,
+    "nodes": 3956,
     "edges": 24517,
-    "density": 0.001568,
+    "density": 0.001567,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
