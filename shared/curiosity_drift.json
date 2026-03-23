@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-23T09:40:03.683077+00:00",
+  "timestamp": "2026-03-23T14:08:00.800263+00:00",
   "session_id": null,
   "targets": [
     {
@@ -28,21 +28,6 @@
       "components": {
         "isolation": 0.98,
         "bridging": 0.705,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "session-672-2026-03-05",
-      "curiosity_score": 0.5725,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 672 (2026-03-05): You're right, let me be clearer. You have:\n\n- **5V step-down** (for Pi)\n- **Buck converter** (",
-      "degree": 2,
-      "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
@@ -77,6 +62,21 @@
         "survivor": 0.75,
         "binding_gap": 0.0
       }
+    },
+    {
+      "id": "dglj31yd",
+      "curiosity_score": 0.5902,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 3 times but poorly integrated (low Phi)",
+      "preview": "thought-17674b31 Still 1 community. This graph is deeply interconnected. Label propagation converges quickly because the",
+      "degree": 15,
+      "components": {
+        "isolation": 0.977,
+        "bridging": 0.257,
+        "domain_gap": 0.478,
+        "survivor": 0.0,
+        "binding_gap": 1.0
+      }
     }
   ],
   "active_goals": [
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4043,
+    "nodes": 4044,
     "edges": 24537,
     "density": 0.001501,
     "sparsity_score": 0.0,
