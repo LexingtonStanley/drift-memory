@@ -1,79 +1,79 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-23T23:02:22.166344+00:00",
+  "timestamp": "2026-03-23T23:36:57.899047+00:00",
   "session_id": null,
   "targets": [
     {
-      "id": "kmv7k4r4",
-      "curiosity_score": 0.7232,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 5 times but poorly integrated (low Phi)",
-      "preview": "Nox (rockywuest) went LIVE with drift-memory on PiDog — a physical robot. 7 memories in 90 seconds from sensor data, tou",
-      "degree": 19,
-      "components": {
-        "isolation": 0.971,
-        "bridging": 0.661,
-        "domain_gap": 0.748,
-        "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
       "id": "session-783-2026-03-13",
-      "curiosity_score": 0.6076,
+      "curiosity_score": 0.6089,
       "primary_factor": "isolation",
-      "reason": "Only 13 edges — disconnected from graph",
+      "reason": "Only 17 edges — disconnected from graph",
       "preview": "Session 783 (2026-03-13): The signal isn't reaching the Sabertooth at all. Since we proved pin 14 can toggle electricall",
-      "degree": 13,
+      "degree": 17,
       "components": {
-        "isolation": 0.98,
-        "bridging": 0.705,
+        "isolation": 0.974,
+        "bridging": 0.721,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "mzizxdal",
-      "curiosity_score": 0.5935,
+      "id": "1bl7yf87",
+      "curiosity_score": 0.5878,
       "primary_factor": "binding_gap",
       "reason": "Recalled 3 times but poorly integrated (low Phi)",
-      "preview": "[Session 2026-02-18] Thread: Platform Sweep and Engagement. The agent launched multiple parallel agents to check and eng",
-      "degree": 17,
+      "preview": "thought-235896db Done. Here's what I did:\n\n**1. Fixed the source** (`stop.py` - `update_episodic_memory()`):\n- Added a d",
+      "degree": 7,
       "components": {
-        "isolation": 0.974,
-        "bridging": 0.456,
-        "domain_gap": 0.3,
+        "isolation": 0.989,
+        "bridging": 0.286,
+        "domain_gap": 0.419,
         "survivor": 0.0,
         "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-672-2026-03-05",
+      "curiosity_score": 0.5725,
+      "primary_factor": "bridging",
+      "reason": "Could bridge 100% disconnected neighbor pairs",
+      "preview": "Session 672 (2026-03-05): You're right, let me be clearer. You have:\n\n- **5V step-down** (for Pi)\n- **Buck converter** (",
+      "degree": 2,
+      "components": {
+        "isolation": 0.667,
+        "bridging": 1.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 0.0
       }
     },
     {
       "id": "session-608-2026-03-04",
-      "curiosity_score": 0.5903,
+      "curiosity_score": 0.5913,
       "primary_factor": "isolation",
-      "reason": "Only 8 edges — disconnected from graph",
+      "reason": "Only 12 edges — disconnected from graph",
       "preview": "Session 608 (2026-03-04): Ha, you've got a solid kit there. Let me break it down simply because the wiring is actually s",
-      "degree": 8,
+      "degree": 12,
       "components": {
-        "isolation": 0.988,
-        "bridging": 0.607,
+        "isolation": 0.982,
+        "bridging": 0.621,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "dglj31yd",
-      "curiosity_score": 0.5902,
+      "id": "kamt57j7",
+      "curiosity_score": 0.5868,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 3 times but poorly integrated (low Phi)",
-      "preview": "thought-17674b31 Still 1 community. This graph is deeply interconnected. Label propagation converges quickly because the",
-      "degree": 15,
+      "reason": "Recalled 9 times but poorly integrated (low Phi)",
+      "preview": "HIGH COUNCIL SDK VISION (Lex, session 571): Multi-faceted agent orchestration system. Architectures needed: (1) Individu",
+      "degree": 19,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.257,
-        "domain_gap": 0.478,
+        "isolation": 0.971,
+        "bridging": 0.398,
+        "domain_gap": 0.329,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4104,
+    "nodes": 4105,
     "edges": 24537,
-    "density": 0.001457,
+    "density": 0.001456,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
