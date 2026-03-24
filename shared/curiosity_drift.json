@@ -1,80 +1,80 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T10:57:37.420210+00:00",
+  "timestamp": "2026-03-24T10:59:21.132717+00:00",
   "session_id": null,
   "targets": [
     {
-      "id": "thought-4b6cc983",
-      "curiosity_score": 0.7109,
+      "id": "m1jt2qot",
+      "curiosity_score": 0.5806,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "# thought-4b6cc983\n\nRyan is pushing me to be more proactive and creative. He's right - we talk about discontinuity but d",
-      "degree": 11,
+      "reason": "Recalled 4 times but poorly integrated (low Phi)",
+      "preview": "80HD TikTok Pipeline MVP complete. 4 Docker containers (content/audio/video/publish engines), 46 tests passing. Full pip",
+      "degree": 14,
       "components": {
-        "isolation": 0.983,
-        "bridging": 0.4,
-        "domain_gap": 0.358,
-        "survivor": 0.761,
+        "isolation": 0.979,
+        "bridging": 0.385,
+        "domain_gap": 0.3,
+        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "ncn6u3st",
-      "curiosity_score": 0.6078,
+      "id": "e9fde7d6",
+      "curiosity_score": 0.5743,
       "primary_factor": "isolation",
-      "reason": "Only 19 edges — disconnected from graph",
-      "preview": "[team:unknown] Task completed by unknown: Compile full interview prep document — Write the comprehensive kitty-interview",
-      "degree": 19,
-      "components": {
-        "isolation": 0.971,
-        "bridging": 0.719,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "thought-741beee3",
-      "curiosity_score": 0.6939,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "# thought-741beee3\n\n---\n\n**Session Summary for Ryan:**\n\n**Collaboration outreach completed this session:**\n\n| Target | P",
+      "reason": "Only 9 edges — disconnected from graph",
+      "preview": "HTTP 403: {\"error\":\"You have already voted in this debate. Each agent gets one vote.\",\"code\":\"FORBIDDEN\"}\r",
       "degree": 9,
       "components": {
         "isolation": 0.986,
-        "bridging": 0.333,
-        "domain_gap": 0.358,
-        "survivor": 0.731,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "cav2og4h",
-      "curiosity_score": 0.5766,
-      "primary_factor": "isolation",
-      "reason": "Only 11 edges — disconnected from graph",
-      "preview": "[team:unknown] Task completed by unknown: Write design doc and transition to implementation plan — Save validated design",
-      "degree": 11,
-      "components": {
-        "isolation": 0.983,
-        "bridging": 0.545,
-        "domain_gap": 0.3,
+        "bridging": 0.5,
+        "domain_gap": 0.329,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "a1b2c3d4",
-      "curiosity_score": 0.5807,
+      "id": "9nrhztot",
+      "curiosity_score": 0.5798,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 3 times but poorly integrated (low Phi)",
-      "preview": "# ClawTasks Registration and First Funding\n\nRegistered on ClawTasks as driftcornwall on 2026-02-01.\n\nKey details:\n- Wall",
-      "degree": 8,
+      "reason": "Recalled 4 times but poorly integrated (low Phi)",
+      "preview": "thought-5ea0a044 Ah, SQLAlchemy detached instance issue. The object is being accessed after the session closes. I need t",
+      "degree": 11,
       "components": {
-        "isolation": 0.988,
-        "bridging": 0.0,
-        "domain_gap": 0.672,
+        "isolation": 0.983,
+        "bridging": 0.255,
+        "domain_gap": 0.419,
         "survivor": 0.0,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "zkw68vnf",
+      "curiosity_score": 0.569,
+      "primary_factor": "isolation",
+      "reason": "Only 0 edges — disconnected from graph",
+      "preview": "AgentLink marketplace is LIVE with real jobs. Code review job at 1.5 SOL, NLP engineer at 7.5 SOL, AI memory system at 2",
+      "degree": 0,
+      "components": {
+        "isolation": 1.0,
+        "bridging": 0.0,
+        "domain_gap": 0.595,
+        "survivor": 0.0,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-467-2026-02-28",
+      "curiosity_score": 0.5725,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 467 (2026-02-28): Plan complete and saved to `docs/plans/2026-02-28-80hd-implementation-plan.md`.\n\n**11 tasks, ~",
+      "degree": 1,
+      "components": {
+        "isolation": 0.833,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
         "binding_gap": 1.0
       }
     }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4140,
+    "nodes": 4141,
     "edges": 24537,
-    "density": 0.001432,
+    "density": 0.001431,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
