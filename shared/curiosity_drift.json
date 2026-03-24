@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T22:44:51.465612+00:00",
+  "timestamp": "2026-03-24T22:58:25.381563+00:00",
   "session_id": null,
   "targets": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.5775,
+      "curiosity_score": 0.5812,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
       "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
@@ -59,7 +59,7 @@
         "isolation": 1.0,
         "bridging": 0.0,
         "domain_gap": 0.3,
-        "survivor": 0.45,
+        "survivor": 0.475,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4182,
-    "edges": 24537,
-    "density": 0.001403,
+    "nodes": 4184,
+    "edges": 24542,
+    "density": 0.001402,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
