@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T22:58:25.381563+00:00",
+  "timestamp": "2026-03-24T23:14:52.735901+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,6 +34,36 @@
       }
     },
     {
+      "id": "session-599-2026-03-04",
+      "curiosity_score": 0.6471,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
+      "degree": 15,
+      "components": {
+        "isolation": 0.977,
+        "bridging": 0.419,
+        "domain_gap": 0.3,
+        "survivor": 0.4,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-1050-2026-03-23",
+      "curiosity_score": 0.5962,
+      "primary_factor": "isolation",
+      "reason": "Only 0 edges — disconnected from graph",
+      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
+      "degree": 0,
+      "components": {
+        "isolation": 1.0,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.575,
+        "binding_gap": 1.0
+      }
+    },
+    {
       "id": "capabilities",
       "curiosity_score": 0.6425,
       "primary_factor": "binding_gap",
@@ -44,36 +74,6 @@
         "isolation": 0.973,
         "bridging": 0.464,
         "domain_gap": 0.539,
-        "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.5812,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.475,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "9nrhztot",
-      "curiosity_score": 0.6376,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 4 times but poorly integrated (low Phi)",
-      "preview": "thought-5ea0a044 Ah, SQLAlchemy detached instance issue. The object is being accessed after the session closes. I need t",
-      "degree": 15,
-      "components": {
-        "isolation": 0.977,
-        "bridging": 0.552,
-        "domain_gap": 0.419,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4184,
+    "nodes": 4185,
     "edges": 24542,
     "density": 0.001402,
     "sparsity_score": 0.0,
