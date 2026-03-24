@@ -1,18 +1,18 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T10:19:32.265472+00:00",
+  "timestamp": "2026-03-24T10:20:18.277909+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "thought-4b6cc983",
-      "curiosity_score": 0.6984,
+      "curiosity_score": 0.7109,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "# thought-4b6cc983\n\nRyan is pushing me to be more proactive and creative. He's right - we talk about discontinuity but d",
-      "degree": 9,
+      "degree": 11,
       "components": {
-        "isolation": 0.986,
-        "bridging": 0.333,
+        "isolation": 0.983,
+        "bridging": 0.4,
         "domain_gap": 0.358,
         "survivor": 0.761,
         "binding_gap": 1.0
@@ -20,29 +20,14 @@
     },
     {
       "id": "ncn6u3st",
-      "curiosity_score": 0.6075,
+      "curiosity_score": 0.6078,
       "primary_factor": "isolation",
-      "reason": "Only 17 edges — disconnected from graph",
+      "reason": "Only 19 edges — disconnected from graph",
       "preview": "[team:unknown] Task completed by unknown: Compile full interview prep document — Write the comprehensive kitty-interview",
-      "degree": 17,
+      "degree": 19,
       "components": {
-        "isolation": 0.974,
-        "bridging": 0.713,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 0.0
-      }
-    },
-    {
-      "id": "4kqzaszp",
-      "curiosity_score": 0.5725,
-      "primary_factor": "bridging",
-      "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "[team:unknown] Task completed by unknown: US-003 + US-004: Transcription (whisper-rs) + Speaker Diarization",
-      "degree": 2,
-      "components": {
-        "isolation": 0.667,
-        "bridging": 1.0,
+        "isolation": 0.971,
+        "bridging": 0.719,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
@@ -50,14 +35,14 @@
     },
     {
       "id": "thought-741beee3",
-      "curiosity_score": 0.6853,
+      "curiosity_score": 0.6939,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "# thought-741beee3\n\n---\n\n**Session Summary for Ryan:**\n\n**Collaboration outreach completed this session:**\n\n| Target | P",
-      "degree": 7,
+      "degree": 9,
       "components": {
-        "isolation": 0.989,
-        "bridging": 0.286,
+        "isolation": 0.986,
+        "bridging": 0.333,
         "domain_gap": 0.358,
         "survivor": 0.731,
         "binding_gap": 1.0
@@ -65,17 +50,32 @@
     },
     {
       "id": "cav2og4h",
-      "curiosity_score": 0.5765,
+      "curiosity_score": 0.5766,
       "primary_factor": "isolation",
-      "reason": "Only 6 edges — disconnected from graph",
+      "reason": "Only 11 edges — disconnected from graph",
       "preview": "[team:unknown] Task completed by unknown: Write design doc and transition to implementation plan — Save validated design",
-      "degree": 6,
+      "degree": 11,
       "components": {
-        "isolation": 0.991,
-        "bridging": 0.533,
+        "isolation": 0.983,
+        "bridging": 0.545,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
+      }
+    },
+    {
+      "id": "a1b2c3d4",
+      "curiosity_score": 0.5807,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 3 times but poorly integrated (low Phi)",
+      "preview": "# ClawTasks Registration and First Funding\n\nRegistered on ClawTasks as driftcornwall on 2026-02-01.\n\nKey details:\n- Wall",
+      "degree": 8,
+      "components": {
+        "isolation": 0.988,
+        "bridging": 0.0,
+        "domain_gap": 0.672,
+        "survivor": 0.0,
+        "binding_gap": 1.0
       }
     }
   ],
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4129,
+    "nodes": 4130,
     "edges": 24537,
-    "density": 0.00144,
+    "density": 0.001439,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
