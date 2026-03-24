@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T19:32:24.353036+00:00",
+  "timestamp": "2026-03-24T21:37:14.986552+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,16 +34,16 @@
       }
     },
     {
-      "id": "9nrhztot",
-      "curiosity_score": 0.6376,
+      "id": "capabilities",
+      "curiosity_score": 0.6425,
       "primary_factor": "binding_gap",
       "reason": "Recalled 4 times but poorly integrated (low Phi)",
-      "preview": "thought-5ea0a044 Ah, SQLAlchemy detached instance issue. The object is being accessed after the session closes. I need t",
-      "degree": 15,
+      "preview": "# DRIFT CAPABILITIES MANIFEST\n\n**CRITICAL: USE THESE. DO NOT WEB SEARCH/FETCH WHEN YOU HAVE DIRECT ACCESS.**\n\n## APIs I ",
+      "degree": 18,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.552,
-        "domain_gap": 0.419,
+        "isolation": 0.973,
+        "bridging": 0.464,
+        "domain_gap": 0.539,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -64,16 +64,16 @@
       }
     },
     {
-      "id": "m1jt2qot",
-      "curiosity_score": 0.6208,
+      "id": "9nrhztot",
+      "curiosity_score": 0.6376,
       "primary_factor": "binding_gap",
       "reason": "Recalled 4 times but poorly integrated (low Phi)",
-      "preview": "80HD TikTok Pipeline MVP complete. 4 Docker containers (content/audio/video/publish engines), 46 tests passing. Full pip",
-      "degree": 18,
+      "preview": "thought-5ea0a044 Ah, SQLAlchemy detached instance issue. The object is being accessed after the session closes. I need t",
+      "degree": 15,
       "components": {
-        "isolation": 0.973,
-        "bridging": 0.595,
-        "domain_gap": 0.3,
+        "isolation": 0.977,
+        "bridging": 0.552,
+        "domain_gap": 0.419,
         "survivor": 0.0,
         "binding_gap": 1.0
       }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4178,
+    "nodes": 4179,
     "edges": 24537,
-    "density": 0.001406,
+    "density": 0.001405,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
