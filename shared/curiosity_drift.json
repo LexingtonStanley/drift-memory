@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T23:17:25.104020+00:00",
+  "timestamp": "2026-03-24T23:58:28.650612+00:00",
   "session_id": null,
   "targets": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "id": "session-599-2026-03-04",
-      "curiosity_score": 0.6546,
+      "curiosity_score": 0.6583,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
@@ -44,13 +44,13 @@
         "isolation": 0.977,
         "bridging": 0.419,
         "domain_gap": 0.3,
-        "survivor": 0.45,
+        "survivor": 0.475,
         "binding_gap": 1.0
       }
     },
     {
       "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.6038,
+      "curiosity_score": 0.6075,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
       "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
@@ -59,7 +59,7 @@
         "isolation": 1.0,
         "bridging": 0.0,
         "domain_gap": 0.3,
-        "survivor": 0.625,
+        "survivor": 0.65,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4188,
+    "nodes": 4189,
     "edges": 24542,
-    "density": 0.0014,
+    "density": 0.001399,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
