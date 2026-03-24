@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T00:46:38.521447+00:00",
+  "timestamp": "2026-03-24T00:47:17.911969+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,11 +34,11 @@
       }
     },
     {
-      "id": "session-704-2026-03-10",
+      "id": "session-386-2026-02-27",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 704 (2026-03-10): No, I didn't mention the embodiment to Rocky — the conversation was focused on the MCP server ",
+      "preview": "Session 386 (2026-02-27): Looking good. Let me check everything against the build plan.\n\n## Cart Audit (20 items)\n\n| # |",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4121,
+    "nodes": 4122,
     "edges": 24537,
-    "density": 0.001445,
+    "density": 0.001444,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
