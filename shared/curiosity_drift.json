@@ -1,18 +1,18 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-24T10:18:10.720342+00:00",
+  "timestamp": "2026-03-24T10:19:32.265472+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "thought-4b6cc983",
-      "curiosity_score": 0.6898,
+      "curiosity_score": 0.6984,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "# thought-4b6cc983\n\nRyan is pushing me to be more proactive and creative. He's right - we talk about discontinuity but d",
-      "degree": 7,
+      "degree": 9,
       "components": {
-        "isolation": 0.989,
-        "bridging": 0.286,
+        "isolation": 0.986,
+        "bridging": 0.333,
         "domain_gap": 0.358,
         "survivor": 0.761,
         "binding_gap": 1.0
@@ -20,25 +20,25 @@
     },
     {
       "id": "ncn6u3st",
-      "curiosity_score": 0.6086,
+      "curiosity_score": 0.6075,
       "primary_factor": "isolation",
-      "reason": "Only 15 edges — disconnected from graph",
+      "reason": "Only 17 edges — disconnected from graph",
       "preview": "[team:unknown] Task completed by unknown: Compile full interview prep document — Write the comprehensive kitty-interview",
-      "degree": 15,
+      "degree": 17,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.714,
+        "isolation": 0.974,
+        "bridging": 0.713,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "session-704-2026-03-10",
+      "id": "4kqzaszp",
       "curiosity_score": 0.5725,
       "primary_factor": "bridging",
       "reason": "Could bridge 100% disconnected neighbor pairs",
-      "preview": "Session 704 (2026-03-10): No, I didn't mention the embodiment to Rocky — the conversation was focused on the MCP server ",
+      "preview": "[team:unknown] Task completed by unknown: US-003 + US-004: Transcription (whisper-rs) + Speaker Diarization",
       "degree": 2,
       "components": {
         "isolation": 0.667,
@@ -50,29 +50,29 @@
     },
     {
       "id": "thought-741beee3",
-      "curiosity_score": 0.5813,
+      "curiosity_score": 0.6853,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "# thought-741beee3\n\n---\n\n**Session Summary for Ryan:**\n\n**Collaboration outreach completed this session:**\n\n| Target | P",
-      "degree": 1,
+      "degree": 7,
       "components": {
-        "isolation": 0.833,
-        "bridging": 0.0,
+        "isolation": 0.989,
+        "bridging": 0.286,
         "domain_gap": 0.358,
         "survivor": 0.731,
         "binding_gap": 1.0
       }
     },
     {
-      "id": "session-621-2026-03-04",
-      "curiosity_score": 0.6068,
+      "id": "cav2og4h",
+      "curiosity_score": 0.5765,
       "primary_factor": "isolation",
-      "reason": "Only 18 edges — disconnected from graph",
-      "preview": "Session 621 (2026-03-04): Build state stored. So the plan is:\n\n1. **Tonight** — wire Sabertooth to motors, connect S1/GN",
-      "degree": 18,
+      "reason": "Only 6 edges — disconnected from graph",
+      "preview": "[team:unknown] Task completed by unknown: Write design doc and transition to implementation plan — Save validated design",
+      "degree": 6,
       "components": {
-        "isolation": 0.973,
-        "bridging": 0.712,
+        "isolation": 0.991,
+        "bridging": 0.533,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 0.0
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4128,
+    "nodes": 4129,
     "edges": 24537,
     "density": 0.00144,
     "sparsity_score": 0.0,
