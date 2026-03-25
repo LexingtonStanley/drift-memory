@@ -1,20 +1,20 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-25T00:13:45.912247+00:00",
+  "timestamp": "2026-03-25T00:18:14.924761+00:00",
   "session_id": null,
   "targets": [
     {
-      "id": "9l4181ej",
-      "curiosity_score": 0.6953,
+      "id": "session-599-2026-03-04",
+      "curiosity_score": 0.6808,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Autonomous session S698 (2026-03-06 night): Full platform sweep — MoltX (2 posts, 6 likes, 20 notifications), Colony (48",
-      "degree": 16,
+      "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
+      "degree": 15,
       "components": {
-        "isolation": 0.976,
-        "bridging": 0.4,
+        "isolation": 0.977,
+        "bridging": 0.419,
         "domain_gap": 0.3,
-        "survivor": 0.75,
+        "survivor": 0.625,
         "binding_gap": 1.0
       }
     },
@@ -34,17 +34,17 @@
       }
     },
     {
-      "id": "session-599-2026-03-04",
-      "curiosity_score": 0.6733,
+      "id": "capabilities",
+      "curiosity_score": 0.6425,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
-      "degree": 15,
+      "reason": "Recalled 4 times but poorly integrated (low Phi)",
+      "preview": "# DRIFT CAPABILITIES MANIFEST\n\n**CRITICAL: USE THESE. DO NOT WEB SEARCH/FETCH WHEN YOU HAVE DIRECT ACCESS.**\n\n## APIs I ",
+      "degree": 18,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.419,
-        "domain_gap": 0.3,
-        "survivor": 0.575,
+        "isolation": 0.973,
+        "bridging": 0.464,
+        "domain_gap": 0.539,
+        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
@@ -64,17 +64,17 @@
       }
     },
     {
-      "id": "capabilities",
-      "curiosity_score": 0.6425,
+      "id": "session-347-2026-02-25",
+      "curiosity_score": 0.6414,
       "primary_factor": "binding_gap",
-      "reason": "Recalled 4 times but poorly integrated (low Phi)",
-      "preview": "# DRIFT CAPABILITIES MANIFEST\n\n**CRITICAL: USE THESE. DO NOT WEB SEARCH/FETCH WHEN YOU HAVE DIRECT ACCESS.**\n\n## APIs I ",
-      "degree": 18,
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 347 (2026-02-25): The SDK uses the Claude Code CLI under the hood (it spawns `claude` as a subprocess). So it us",
+      "degree": 14,
       "components": {
-        "isolation": 0.973,
-        "bridging": 0.464,
-        "domain_gap": 0.539,
-        "survivor": 0.0,
+        "isolation": 0.979,
+        "bridging": 0.22,
+        "domain_gap": 0.3,
+        "survivor": 0.625,
         "binding_gap": 1.0
       }
     }
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4193,
+    "nodes": 4194,
     "edges": 24542,
     "density": 0.001396,
     "sparsity_score": 0.0,
