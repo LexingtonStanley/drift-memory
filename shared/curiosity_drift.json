@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-25T20:35:24.567184+00:00",
+  "timestamp": "2026-03-25T20:37:40.763907+00:00",
   "session_id": null,
   "targets": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "id": "session-1114-2026-03-24",
-      "curiosity_score": 0.6448,
+      "curiosity_score": 0.6485,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "Session 1114 (2026-03-24): This is the real deal. Look at what it produced:\n\n**\"Dust of Urartu\"** — D minor, 58 BPM, 3 m",
@@ -74,7 +74,7 @@
         "isolation": 0.974,
         "bridging": 0.206,
         "domain_gap": 0.3,
-        "survivor": 0.675,
+        "survivor": 0.7,
         "binding_gap": 1.0
       }
     }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4239,
+    "nodes": 4240,
     "edges": 24552,
-    "density": 0.001367,
+    "density": 0.001366,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
