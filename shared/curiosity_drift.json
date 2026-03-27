@@ -1,48 +1,18 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-27T19:54:13.694212+00:00",
+  "timestamp": "2026-03-27T20:00:12.963173+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "session-599-2026-03-04",
-      "curiosity_score": 0.6996,
+      "curiosity_score": 0.719,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
-      "degree": 15,
+      "degree": 18,
       "components": {
-        "isolation": 0.977,
-        "bridging": 0.419,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.6225,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-347-2026-02-25",
-      "curiosity_score": 0.6601,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 347 (2026-02-25): The SDK uses the Claude Code CLI under the hood (it spawns `claude` as a subprocess). So it us",
-      "degree": 14,
-      "components": {
-        "isolation": 0.979,
-        "bridging": 0.22,
+        "isolation": 0.973,
+        "bridging": 0.523,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 1.0
@@ -50,29 +20,59 @@
     },
     {
       "id": "e9fde7d6",
-      "curiosity_score": 0.611,
+      "curiosity_score": 0.6113,
       "primary_factor": "isolation",
-      "reason": "Only 13 edges — disconnected from graph",
+      "reason": "Only 19 edges — disconnected from graph",
       "preview": "HTTP 403: {\"error\":\"You have already voted in this debate. Each agent gets one vote.\",\"code\":\"FORBIDDEN\"}\r",
-      "degree": 13,
+      "degree": 19,
       "components": {
-        "isolation": 0.98,
-        "bridging": 0.692,
+        "isolation": 0.971,
+        "bridging": 0.708,
         "domain_gap": 0.329,
         "survivor": 0.75,
         "binding_gap": 0.0
       }
     },
     {
-      "id": "session-1114-2026-03-24",
-      "curiosity_score": 0.6531,
+      "id": "session-347-2026-02-25",
+      "curiosity_score": 0.6913,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 1114 (2026-03-24): This is the real deal. Look at what it produced:\n\n**\"Dust of Urartu\"** — D minor, 58 BPM, 3 m",
+      "preview": "Session 347 (2026-02-25): The SDK uses the Claude Code CLI under the hood (it spawns `claude` as a subprocess). So it us",
       "degree": 17,
       "components": {
         "isolation": 0.974,
-        "bridging": 0.191,
+        "bridging": 0.382,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "rr5f644t",
+      "curiosity_score": 0.6102,
+      "primary_factor": "isolation",
+      "reason": "Only 5 edges — disconnected from graph",
+      "preview": "[team:unknown] Task completed by unknown: Create enhanced MIDI writer with full CC/keyswitch support",
+      "degree": 5,
+      "components": {
+        "isolation": 0.992,
+        "bridging": 0.7,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 0.0
+      }
+    },
+    {
+      "id": "session-1148-2026-03-25",
+      "curiosity_score": 0.6444,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 1148 (2026-03-25): Parameter-matched comparison launched. Testing 8 configs:\n\n| Config | Head Params | Replay |\n",
+      "degree": 19,
+      "components": {
+        "isolation": 0.971,
+        "bridging": 0.152,
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 1.0
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4264,
+    "nodes": 4265,
     "edges": 24552,
-    "density": 0.001351,
+    "density": 0.00135,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
