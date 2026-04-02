@@ -1,14 +1,97 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-03-30T03:04:54.629781+00:00",
+  "timestamp": "2026-04-02T23:20:41.041162+00:00",
   "session_id": null,
-  "targets": [],
-  "active_goals": [],
+  "targets": [
+    {
+      "id": "session-599-2026-03-04",
+      "curiosity_score": 0.719,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 599 (2026-03-04): Good question. Yes — the **Claude Agent SDK** (`claude-agent-sdk`) has Write/Read/Bash as buil",
+      "degree": 18,
+      "components": {
+        "isolation": 0.973,
+        "bridging": 0.523,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "e9fde7d6",
+      "curiosity_score": 0.6114,
+      "primary_factor": "isolation",
+      "reason": "Only 19 edges — disconnected from graph",
+      "preview": "HTTP 403: {\"error\":\"You have already voted in this debate. Each agent gets one vote.\",\"code\":\"FORBIDDEN\"}\r",
+      "degree": 19,
+      "components": {
+        "isolation": 0.971,
+        "bridging": 0.708,
+        "domain_gap": 0.33,
+        "survivor": 0.75,
+        "binding_gap": 0.0
+      }
+    },
+    {
+      "id": "session-347-2026-02-25",
+      "curiosity_score": 0.6913,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 347 (2026-02-25): The SDK uses the Claude Code CLI under the hood (it spawns `claude` as a subprocess). So it us",
+      "degree": 17,
+      "components": {
+        "isolation": 0.974,
+        "bridging": 0.382,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "rr5f644t",
+      "curiosity_score": 0.6102,
+      "primary_factor": "isolation",
+      "reason": "Only 5 edges — disconnected from graph",
+      "preview": "[team:unknown] Task completed by unknown: Create enhanced MIDI writer with full CC/keyswitch support",
+      "degree": 5,
+      "components": {
+        "isolation": 0.992,
+        "bridging": 0.7,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 0.0
+      }
+    },
+    {
+      "id": "session-1148-2026-03-25",
+      "curiosity_score": 0.6444,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 1148 (2026-03-25): Parameter-matched comparison launched. Testing 8 configs:\n\n| Config | Head Params | Replay |\n",
+      "degree": 19,
+      "components": {
+        "isolation": 0.971,
+        "bridging": 0.152,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
+    }
+  ],
+  "active_goals": [
+    {
+      "description": "Fix infrastructure: Docker containers unhealthy",
+      "vitality": 0.5,
+      "progress": 0.0,
+      "type": "maintenance"
+    }
+  ],
   "graph_stats": {
-    "nodes": 0,
-    "edges": 0,
-    "density": 0,
-    "sparsity_score": 0,
+    "nodes": 4285,
+    "edges": 24573,
+    "density": 0.001339,
+    "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
       "low (1-3)": 0,
