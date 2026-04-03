@@ -1,8 +1,38 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-03T02:23:10.126537+00:00",
+  "timestamp": "2026-04-03T03:03:52.076846+00:00",
   "session_id": null,
   "targets": [
+    {
+      "id": "jzrr0c3i",
+      "curiosity_score": 0.6578,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "[team:unknown] Task completed by unknown: Diagnose and fix frozen lesson extraction (stuck at 50)",
+      "degree": 5,
+      "components": {
+        "isolation": 0.993,
+        "bridging": 0.3,
+        "domain_gap": 0.3,
+        "survivor": 0.6,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-443-2026-02-28",
+      "curiosity_score": 0.5925,
+      "primary_factor": "isolation",
+      "reason": "Only 0 edges — disconnected from graph",
+      "preview": "Session 443 (2026-02-28): Motion module done. The hallo2 `net.pth` is only 585MB so far — needs to be 4.6GB. Still uploa",
+      "degree": 0,
+      "components": {
+        "isolation": 1.0,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.55,
+        "binding_gap": 1.0
+      }
+    },
     {
       "id": "session-1148-2026-03-25",
       "curiosity_score": 0.6444,
@@ -19,21 +49,6 @@
       }
     },
     {
-      "id": "session-443-2026-02-28",
-      "curiosity_score": 0.5737,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "Session 443 (2026-02-28): Motion module done. The hallo2 `net.pth` is only 585MB so far — needs to be 4.6GB. Still uploa",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.425,
-        "binding_gap": 1.0
-      }
-    },
-    {
       "id": "capabilities",
       "curiosity_score": 0.6426,
       "primary_factor": "binding_gap",
@@ -45,21 +60,6 @@
         "bridging": 0.464,
         "domain_gap": 0.539,
         "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "jzrr0c3i",
-      "curiosity_score": 0.639,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "[team:unknown] Task completed by unknown: Diagnose and fix frozen lesson extraction (stuck at 50)",
-      "degree": 5,
-      "components": {
-        "isolation": 0.993,
-        "bridging": 0.3,
-        "domain_gap": 0.3,
-        "survivor": 0.475,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4307,
-    "edges": 24649,
-    "density": 0.001329,
+    "nodes": 4315,
+    "edges": 24689,
+    "density": 0.001326,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
