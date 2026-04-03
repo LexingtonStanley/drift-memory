@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-03T00:31:05.517587+00:00",
+  "timestamp": "2026-04-03T00:33:05.605409+00:00",
   "session_id": null,
   "targets": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "id": "session-432-2026-02-28",
-      "curiosity_score": 0.6539,
+      "curiosity_score": 0.6577,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "Session 432 (2026-02-28): The key IS being offered correctly (SHA256:7WH/5a...) but RunPod is rejecting it. This means t",
@@ -74,7 +74,7 @@
         "isolation": 0.982,
         "bridging": 0.409,
         "domain_gap": 0.3,
-        "survivor": 0.45,
+        "survivor": 0.475,
         "binding_gap": 1.0
       }
     }
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4290,
+    "nodes": 4291,
     "edges": 24589,
     "density": 0.001336,
     "sparsity_score": 0.0,
