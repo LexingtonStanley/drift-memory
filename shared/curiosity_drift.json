@@ -1,65 +1,20 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-07T19:04:41.319244+00:00",
+  "timestamp": "2026-04-07T19:47:59.631824+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "jzrr0c3i",
-      "curiosity_score": 0.6803,
+      "curiosity_score": 0.7034,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "[team:unknown] Task completed by unknown: Diagnose and fix frozen lesson extraction (stuck at 50)",
-      "degree": 5,
+      "degree": 15,
       "components": {
-        "isolation": 0.993,
-        "bridging": 0.3,
+        "isolation": 0.978,
+        "bridging": 0.438,
         "domain_gap": 0.3,
         "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-443-2026-02-28",
-      "curiosity_score": 0.6225,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "Session 443 (2026-02-28): Motion module done. The hallo2 `net.pth` is only 585MB so far — needs to be 4.6GB. Still uploa",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "session-1148-2026-03-25",
-      "curiosity_score": 0.6444,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 1148 (2026-03-25): Parameter-matched comparison launched. Testing 8 configs:\n\n| Config | Head Params | Replay |\n",
-      "degree": 19,
-      "components": {
-        "isolation": 0.972,
-        "bridging": 0.152,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "capabilities",
-      "curiosity_score": 0.6426,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 4 times but poorly integrated (low Phi)",
-      "preview": "# DRIFT CAPABILITIES MANIFEST\n\n**CRITICAL: USE THESE. DO NOT WEB SEARCH/FETCH WHEN YOU HAVE DIRECT ACCESS.**\n\n## APIs I ",
-      "degree": 18,
-      "components": {
-        "isolation": 0.973,
-        "bridging": 0.464,
-        "domain_gap": 0.539,
-        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
@@ -77,6 +32,51 @@
         "survivor": 0.0,
         "binding_gap": 1.0
       }
+    },
+    {
+      "id": "m1jt2qot",
+      "curiosity_score": 0.6209,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 4 times but poorly integrated (low Phi)",
+      "preview": "80HD TikTok Pipeline MVP complete. 4 Docker containers (content/audio/video/publish engines), 46 tests passing. Full pip",
+      "degree": 18,
+      "components": {
+        "isolation": 0.973,
+        "bridging": 0.595,
+        "domain_gap": 0.3,
+        "survivor": 0.0,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-979-2026-03-22",
+      "curiosity_score": 0.6203,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 979 (2026-03-22): Good — East West is a future plug-in, not a blocker. We'll design the sound source layer so it",
+      "degree": 5,
+      "components": {
+        "isolation": 0.993,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "session-1050-2026-03-23",
+      "curiosity_score": 0.6198,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
+      "degree": 6,
+      "components": {
+        "isolation": 0.991,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
     }
   ],
   "active_goals": [
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4328,
+    "nodes": 4330,
     "edges": 24689,
-    "density": 0.001318,
+    "density": 0.001317,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
