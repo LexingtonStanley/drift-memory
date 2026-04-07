@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-07T22:22:33.341352+00:00",
+  "timestamp": "2026-04-07T22:28:48.455243+00:00",
   "session_id": null,
   "targets": [
     {
@@ -16,6 +16,21 @@
         "domain_gap": 0.3,
         "survivor": 0.75,
         "binding_gap": 1.0
+      }
+    },
+    {
+      "id": "72l66bqr",
+      "curiosity_score": 0.6406,
+      "primary_factor": "isolation",
+      "reason": "Only 8 edges — disconnected from graph",
+      "preview": "Tailscale installed on phone and PC. Phone MCP now reachable via Tailscale IP 100.67.157.117 regardless of network. Phon",
+      "degree": 8,
+      "components": {
+        "isolation": 0.988,
+        "bridging": 0.429,
+        "domain_gap": 0.748,
+        "survivor": 0.725,
+        "binding_gap": 0.0
       }
     },
     {
@@ -62,21 +77,6 @@
         "survivor": 0.75,
         "binding_gap": 1.0
       }
-    },
-    {
-      "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.6198,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
-      "degree": 6,
-      "components": {
-        "isolation": 0.991,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
     }
   ],
   "active_goals": [
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4342,
+    "nodes": 4343,
     "edges": 24705,
-    "density": 0.001311,
+    "density": 0.00131,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
