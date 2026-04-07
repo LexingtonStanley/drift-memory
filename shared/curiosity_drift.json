@@ -1,11 +1,11 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-07T17:32:38.198817+00:00",
+  "timestamp": "2026-04-07T17:37:00.106612+00:00",
   "session_id": null,
   "targets": [
     {
       "id": "jzrr0c3i",
-      "curiosity_score": 0.6615,
+      "curiosity_score": 0.6653,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "[team:unknown] Task completed by unknown: Diagnose and fix frozen lesson extraction (stuck at 50)",
@@ -14,13 +14,13 @@
         "isolation": 0.993,
         "bridging": 0.3,
         "domain_gap": 0.3,
-        "survivor": 0.625,
+        "survivor": 0.65,
         "binding_gap": 1.0
       }
     },
     {
       "id": "session-443-2026-02-28",
-      "curiosity_score": 0.5962,
+      "curiosity_score": 0.6,
       "primary_factor": "isolation",
       "reason": "Only 0 edges — disconnected from graph",
       "preview": "Session 443 (2026-02-28): Motion module done. The hallo2 `net.pth` is only 585MB so far — needs to be 4.6GB. Still uploa",
@@ -29,7 +29,7 @@
         "isolation": 1.0,
         "bridging": 0.0,
         "domain_gap": 0.3,
-        "survivor": 0.575,
+        "survivor": 0.6,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4317,
+    "nodes": 4318,
     "edges": 24689,
-    "density": 0.001325,
+    "density": 0.001324,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
