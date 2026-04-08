@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T01:53:17.295021+00:00",
+  "timestamp": "2026-04-08T01:57:33.897950+00:00",
   "session_id": null,
   "targets": [
     {
@@ -34,6 +34,21 @@
       }
     },
     {
+      "id": "6hr3t00j",
+      "curiosity_score": 0.6389,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "[team:unknown] Task completed by unknown: Build LongMemEval benchmark runner — Create the core benchmark script: embeddi",
+      "degree": 11,
+      "components": {
+        "isolation": 0.984,
+        "bridging": 0.182,
+        "domain_gap": 0.3,
+        "survivor": 0.65,
+        "binding_gap": 1.0
+      }
+    },
+    {
       "id": "9nrhztot",
       "curiosity_score": 0.6377,
       "primary_factor": "binding_gap",
@@ -45,21 +60,6 @@
         "bridging": 0.552,
         "domain_gap": 0.42,
         "survivor": 0.0,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "6hr3t00j",
-      "curiosity_score": 0.6352,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "[team:unknown] Task completed by unknown: Build LongMemEval benchmark runner — Create the core benchmark script: embeddi",
-      "degree": 11,
-      "components": {
-        "isolation": 0.984,
-        "bridging": 0.182,
-        "domain_gap": 0.3,
-        "survivor": 0.625,
         "binding_gap": 1.0
       }
     },
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4386,
+    "nodes": 4387,
     "edges": 24735,
     "density": 0.001286,
     "sparsity_score": 0.0,
