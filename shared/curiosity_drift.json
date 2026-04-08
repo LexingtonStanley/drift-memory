@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T17:40:27.722907+00:00",
+  "timestamp": "2026-04-08T17:41:03.385939+00:00",
   "session_id": null,
   "targets": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "session-1280-2026-04-08",
-      "curiosity_score": 0.627,
+      "curiosity_score": 0.6307,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "Session 1280 (2026-04-08): That makes perfect sense. The progression would be:\n\n1. **No LLM** (current runs) — pure retr",
@@ -59,7 +59,7 @@
         "isolation": 0.988,
         "bridging": 0.321,
         "domain_gap": 0.3,
-        "survivor": 0.375,
+        "survivor": 0.4,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4424,
+    "nodes": 4425,
     "edges": 24745,
-    "density": 0.001265,
+    "density": 0.001264,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
