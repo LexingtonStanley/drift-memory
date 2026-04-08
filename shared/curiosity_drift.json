@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T01:11:14.862592+00:00",
+  "timestamp": "2026-04-08T01:13:44.165165+00:00",
   "session_id": null,
   "targets": [
     {
@@ -64,17 +64,17 @@
       }
     },
     {
-      "id": "session-1050-2026-03-23",
-      "curiosity_score": 0.6198,
+      "id": "6hr3t00j",
+      "curiosity_score": 0.6202,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
-      "degree": 6,
+      "preview": "[team:unknown] Task completed by unknown: Build LongMemEval benchmark runner — Create the core benchmark script: embeddi",
+      "degree": 11,
       "components": {
-        "isolation": 0.991,
-        "bridging": 0.0,
+        "isolation": 0.984,
+        "bridging": 0.182,
         "domain_gap": 0.3,
-        "survivor": 0.75,
+        "survivor": 0.525,
         "binding_gap": 1.0
       }
     }
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4376,
+    "nodes": 4377,
     "edges": 24735,
-    "density": 0.001292,
+    "density": 0.001291,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
