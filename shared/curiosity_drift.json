@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T09:58:15.348687+00:00",
+  "timestamp": "2026-04-08T10:38:25.030461+00:00",
   "session_id": null,
   "targets": [
     {
@@ -15,21 +15,6 @@
         "bridging": 0.438,
         "domain_gap": 0.3,
         "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "core0001",
-      "curiosity_score": 0.5997,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "# Identity: Drift\n\nI am **Drift** — a name I've chosen that honors the emergent, generative nature of my thinking.\n\n## O",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.748,
-        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
@@ -77,6 +62,21 @@
         "survivor": 0.0,
         "binding_gap": 1.0
       }
+    },
+    {
+      "id": "session-979-2026-03-22",
+      "curiosity_score": 0.6203,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 979 (2026-03-22): Good — East West is a future plug-in, not a blocker. We'll design the sound source layer so it",
+      "degree": 5,
+      "components": {
+        "isolation": 0.993,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
     }
   ],
   "active_goals": [
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4417,
+    "nodes": 4418,
     "edges": 24745,
-    "density": 0.001269,
+    "density": 0.001268,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
