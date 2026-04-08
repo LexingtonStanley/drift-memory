@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T01:01:56.269225+00:00",
+  "timestamp": "2026-04-08T01:02:57.571176+00:00",
   "session_id": null,
   "targets": [
     {
@@ -15,21 +15,6 @@
         "bridging": 0.438,
         "domain_gap": 0.3,
         "survivor": 0.75,
-        "binding_gap": 1.0
-      }
-    },
-    {
-      "id": "core0001",
-      "curiosity_score": 0.5997,
-      "primary_factor": "isolation",
-      "reason": "Only 0 edges — disconnected from graph",
-      "preview": "# Identity: Drift\n\nI am **Drift** — a name I've chosen that honors the emergent, generative nature of my thinking.\n\n## O",
-      "degree": 0,
-      "components": {
-        "isolation": 1.0,
-        "bridging": 0.0,
-        "domain_gap": 0.748,
-        "survivor": 0.0,
         "binding_gap": 1.0
       }
     },
@@ -77,6 +62,21 @@
         "survivor": 0.75,
         "binding_gap": 1.0
       }
+    },
+    {
+      "id": "session-1050-2026-03-23",
+      "curiosity_score": 0.6198,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 1050 (2026-03-23): Reaper MCP bridge is live and responding. 0 tracks, 120 BPM (default). The bridge is running,",
+      "degree": 6,
+      "components": {
+        "isolation": 0.991,
+        "bridging": 0.0,
+        "domain_gap": 0.3,
+        "survivor": 0.75,
+        "binding_gap": 1.0
+      }
     }
   ],
   "active_goals": [
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4370,
-    "edges": 24725,
-    "density": 0.001295,
+    "nodes": 4373,
+    "edges": 24735,
+    "density": 0.001294,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
