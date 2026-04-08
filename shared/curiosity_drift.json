@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T01:29:22.724036+00:00",
+  "timestamp": "2026-04-08T01:33:10.622961+00:00",
   "session_id": null,
   "targets": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "id": "6hr3t00j",
-      "curiosity_score": 0.6277,
+      "curiosity_score": 0.6314,
       "primary_factor": "binding_gap",
       "reason": "Recalled 2 times but poorly integrated (low Phi)",
       "preview": "[team:unknown] Task completed by unknown: Build LongMemEval benchmark runner — Create the core benchmark script: embeddi",
@@ -59,7 +59,7 @@
         "isolation": 0.984,
         "bridging": 0.182,
         "domain_gap": 0.3,
-        "survivor": 0.575,
+        "survivor": 0.6,
         "binding_gap": 1.0
       }
     },
@@ -88,9 +88,9 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4383,
+    "nodes": 4384,
     "edges": 24735,
-    "density": 0.001288,
+    "density": 0.001287,
     "sparsity_score": 0.0,
     "degree_distribution": {
       "isolated": 0,
