@@ -1,6 +1,6 @@
 {
   "agent": "Drift",
-  "timestamp": "2026-04-08T14:59:00.264999+00:00",
+  "timestamp": "2026-04-08T16:29:44.300729+00:00",
   "session_id": null,
   "targets": [
     {
@@ -49,6 +49,21 @@
       }
     },
     {
+      "id": "session-1280-2026-04-08",
+      "curiosity_score": 0.6232,
+      "primary_factor": "binding_gap",
+      "reason": "Recalled 2 times but poorly integrated (low Phi)",
+      "preview": "Session 1280 (2026-04-08): That makes perfect sense. The progression would be:\n\n1. **No LLM** (current runs) — pure retr",
+      "degree": 8,
+      "components": {
+        "isolation": 0.988,
+        "bridging": 0.321,
+        "domain_gap": 0.3,
+        "survivor": 0.35,
+        "binding_gap": 1.0
+      }
+    },
+    {
       "id": "m1jt2qot",
       "curiosity_score": 0.6209,
       "primary_factor": "binding_gap",
@@ -62,21 +77,6 @@
         "survivor": 0.0,
         "binding_gap": 1.0
       }
-    },
-    {
-      "id": "session-979-2026-03-22",
-      "curiosity_score": 0.6203,
-      "primary_factor": "binding_gap",
-      "reason": "Recalled 2 times but poorly integrated (low Phi)",
-      "preview": "Session 979 (2026-03-22): Good — East West is a future plug-in, not a blocker. We'll design the sound source layer so it",
-      "degree": 5,
-      "components": {
-        "isolation": 0.993,
-        "bridging": 0.0,
-        "domain_gap": 0.3,
-        "survivor": 0.75,
-        "binding_gap": 1.0
-      }
     }
   ],
   "active_goals": [
@@ -88,7 +88,7 @@
     }
   ],
   "graph_stats": {
-    "nodes": 4421,
+    "nodes": 4422,
     "edges": 24745,
     "density": 0.001266,
     "sparsity_score": 0.0,
